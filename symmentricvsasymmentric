@@ -1,0 +1,60 @@
+Symmetric vs Asymmetric Encryption
+
+What is Encryption?
+
+Encryption is the process of converting readable data (plaintext) into an unreadable format (ciphertext) to protect information from unauthorized access.
+
+---
+
+Symmetric Encryption
+
+Definition
+
+Symmetric encryption uses the **same secret key** for both encryption and decryption.
+
+Examples
+
+- AES
+- DES
+- 3DES
+- Blowfish
+
+Advantages
+
+- Fast encryption
+- Efficient for large files
+- Requires less computational power
+
+Disadvantages
+
+- Secure key sharing is difficult.
+- If the key is compromised, all encrypted data is at risk.
+
+
+Asymmetric Encryption
+
+Definition
+
+Asymmetric encryption uses **two different keys**:
+
+- Public Key
+- Private Key
+
+The public key encrypts data, while the private key decrypts it.
+
+Examples
+
+- RSA
+- ECC
+- Diffie-Hellman (key exchange)
+
+Advantages
+
+- No need to share secret keys.
+- Supports digital signatures.
+- More secure for communication.
+
+Disadvantages
+
+- Slower than symmetric encryption.
+- Requires more computational resources.
