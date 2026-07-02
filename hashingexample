@@ -1,0 +1,40 @@
+# Hashing Algorithms
+
+## What is Hashing?
+
+Hashing converts data into a fixed-length value called a hash or digest. Unlike encryption, hashing is a one-way process and cannot be reversed.
+
+
+
+## Common Hashing Algorithms
+
+### MD5
+
+- Produces a 128-bit hash.
+- Fast but no longer considered secure.
+
+Example:
+
+Input:
+Hello
+
+Output:
+8b1a9953c4611296a827abf8c47804d7
+
+SHA-1
+
+- Produces a 160-bit hash.
+- Better than MD5 but vulnerable to collision attacks.
+
+SHA-256
+
+- Part of the SHA-2 family.
+- Produces a 256-bit hash.
+- Widely used for secure applications.
+
+Applications
+
+- Password storage
+- File integrity verification
+- Digital signatures
+- Blockchain
